@@ -19,5 +19,4 @@ void main(void){
     printf("%s\n", pc);
     free(pc);
 
-    return 0;
 }
